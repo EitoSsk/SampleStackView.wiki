@@ -1,3 +1,3 @@
 # UIStackViewの特徴
 
-https://raw.github.com/wiki/EitoSsk/SampleStackView/SampleStackView.gif
+https://github.com/wiki/EitoSsk/SampleStackView/SampleStackView.gif
